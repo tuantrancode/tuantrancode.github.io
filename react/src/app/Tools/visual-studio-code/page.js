@@ -40,6 +40,14 @@ export default function VisualStudioCode() {
             <code>Dev Container</code> - <code>ms-vscode.dev-container</code>: Provides support for developing applications in containers, including local development with Dev Containers.
             Allows for creating and managing development environments using Docker containers so the testing env is consistent across all developers and not depending on the local machine.
           </li>
+          <li>Themes:</li>
+          <ul>
+            <li><b><u>Java</u></b>:  <code>IntelliJ IDEA Islands Theme</code> - <code>oleksandrhavrysh.vscode-intellij-theme</code>: Provides a theme that mimics the IntelliJ IDEA interface in VS Code.</li>
+            <ul>
+              <li>Preference: version 1.1.1 with <code>IntelliJ IDEA Classic Dark</code></li>
+            </ul>
+            <li><b><u>Web/React/React Native</u></b>: <code>Dark Modern</code>: one of the pre-installed dark theme</li>
+          </ul>
         </ul>
 
         <h4 className='sub-section-header'>Java / Spring</h4>
@@ -75,9 +83,6 @@ export default function VisualStudioCode() {
           <li>
             <code>Lombok Annotations Support for VS Code</code> - <code>vscjava.vscode-lombok</code>: Provides support
             for Lombok annotations in VS Code.
-          </li>
-          <li>
-            <code>IntelliJ IDEA Islands Theme</code> - <code>oleksandrhavrysh.vscode-intellij-theme</code>: Provides a theme that mimics the IntelliJ IDEA interface in VS Code.
           </li>
           <li>
             <code>Type Decorations - Java, C#, PHP, Swift</code> - <code>devdinist.type-decorations</code>: Adds file type badges (class, interface, enum, etc.) in Java, C#, PHP, and Swift.
